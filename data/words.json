@@ -1,0 +1,895 @@
+[
+  {
+    "k": "危ない",
+    "r": "あぶない",
+    "romaji": "abunai",
+    "m": "dangerous",
+    "id": "builtin-001",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "赤い",
+    "r": "あかい",
+    "romaji": "akai",
+    "m": "red; crimson; scarlet",
+    "id": "builtin-002",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "明るい",
+    "r": "あかるい",
+    "romaji": "akarui",
+    "m": "bright; light",
+    "id": "builtin-003",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "甘い",
+    "r": "あまい",
+    "romaji": "amai",
+    "m": "sweet; sweet-tasting; sugary; naive; indulgent",
+    "id": "builtin-004",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "青い",
+    "r": "あおい",
+    "romaji": "aoi",
+    "m": "blue; azure",
+    "id": "builtin-005",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "新しい",
+    "r": "あたらしい",
+    "romaji": "atarashii",
+    "m": "new; novel; fresh; recent; latest",
+    "id": "builtin-006",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "暖かい",
+    "r": "あたたかい",
+    "romaji": "atatakai",
+    "m": "warm",
+    "id": "builtin-007",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "熱い",
+    "r": "あつい",
+    "romaji": "atsui",
+    "m": "hot",
+    "id": "builtin-008",
+    "type": "い-adj",
+    "tags": [
+      "adjective",
+      "อาหาร"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "厚い",
+    "r": "あつい",
+    "romaji": "atsui",
+    "m": "thick",
+    "id": "builtin-009",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "暑い",
+    "r": "あつい",
+    "romaji": "atsui",
+    "m": "hot; sultry",
+    "id": "builtin-010",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "便利",
+    "r": "べんり",
+    "romaji": "benri",
+    "m": "convenient; handy; useful",
+    "id": "builtin-011",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "小さい",
+    "r": "ちいさい",
+    "romaji": "chiisai",
+    "m": "small; little; tiny",
+    "id": "builtin-012",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "近い",
+    "r": "ちかい",
+    "romaji": "chikai",
+    "m": "near; close",
+    "id": "builtin-013",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "大丈夫",
+    "r": "だいじょうぶ",
+    "romaji": "daijoubu",
+    "m": "OK; okay; alright; problem free",
+    "id": "builtin-014",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "大好き",
+    "r": "だいすき",
+    "romaji": "daisuki",
+    "m": "love; like; like very much",
+    "id": "builtin-015",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "古い",
+    "r": "ふるい",
+    "romaji": "furui",
+    "m": "old (not used for people)",
+    "id": "builtin-016",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "太い",
+    "r": "ふとい",
+    "romaji": "futoi",
+    "m": "fat; thick",
+    "id": "builtin-017",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "元気",
+    "r": "げんき",
+    "romaji": "genki",
+    "m": "lively; full of spirit; energetic; healthy",
+    "id": "builtin-018",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "速い",
+    "r": "はやい",
+    "romaji": "hayai",
+    "m": "fast; quick; hasty; brisk",
+    "id": "builtin-019",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "早い",
+    "r": "はやい",
+    "romaji": "hayai",
+    "m": "fast; early",
+    "id": "builtin-020",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "下手",
+    "r": "へた",
+    "romaji": "heta",
+    "m": "unskillful; poor; awkward",
+    "id": "builtin-021",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "低い",
+    "r": "ひくい",
+    "romaji": "hikui",
+    "m": "short, low",
+    "id": "builtin-022",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "暇",
+    "r": "ひま",
+    "romaji": "hima",
+    "m": "free time",
+    "id": "builtin-023",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "広い",
+    "r": "ひろい",
+    "romaji": "hiroi",
+    "m": "spacious; vast; wide",
+    "id": "builtin-024",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "本当",
+    "r": "ほんとう",
+    "romaji": "hontou",
+    "m": "truth; reality; actuality; fact",
+    "id": "builtin-025",
+    "type": "noun",
+    "tags": [
+      "ทั่วไป"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "欲しい",
+    "r": "ほしい",
+    "romaji": "hoshii",
+    "m": "want",
+    "id": "builtin-026",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "細い",
+    "r": "ほそい",
+    "romaji": "hosoi",
+    "m": "thin; slender",
+    "id": "builtin-027",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "色々",
+    "r": "いろいろ",
+    "romaji": "iroiro",
+    "m": "various",
+    "id": "builtin-028",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "忙しい",
+    "r": "いそがしい",
+    "romaji": "isogashii",
+    "m": "busy",
+    "id": "builtin-029",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "痛い",
+    "r": "いたい",
+    "romaji": "itai",
+    "m": "painful; sore",
+    "id": "builtin-030",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "嫌",
+    "r": "いや",
+    "romaji": "iya",
+    "m": "unpleasant",
+    "id": "builtin-031",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "丈夫",
+    "r": "じょうぶ",
+    "romaji": "joubu",
+    "m": "strong, durable",
+    "id": "builtin-032",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "上手",
+    "r": "じょうず",
+    "romaji": "jouzu",
+    "m": "skillful; skilled; proficient; good (at)",
+    "id": "builtin-033",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "辛い",
+    "r": "からい",
+    "romaji": "karai",
+    "m": "spicy",
+    "id": "builtin-034",
+    "type": "い-adj",
+    "tags": [
+      "adjective",
+      "อาหาร"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "軽い",
+    "r": "かるい",
+    "romaji": "karui",
+    "m": "light",
+    "id": "builtin-035",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "可愛い",
+    "r": "かわいい",
+    "romaji": "kawaii",
+    "m": "cute",
+    "id": "builtin-036",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "結構",
+    "r": "けっこう",
+    "romaji": "kekkou",
+    "m": "splendid, enough",
+    "id": "builtin-037",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "黄色い",
+    "r": "きいろい",
+    "romaji": "kiiroi",
+    "m": "yellow",
+    "id": "builtin-038",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "嫌い",
+    "r": "きらい",
+    "romaji": "kirai",
+    "m": "hate",
+    "id": "builtin-039",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "綺麗",
+    "r": "きれい",
+    "romaji": "kirei",
+    "m": "pretty; lovely; beautiful",
+    "id": "builtin-040",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "汚い",
+    "r": "きたない",
+    "romaji": "kitanai",
+    "m": "dirty",
+    "id": "builtin-041",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "暗い",
+    "r": "くらい",
+    "romaji": "kurai",
+    "m": "dark; gloomy; murky",
+    "id": "builtin-042",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "黒い",
+    "r": "くろい",
+    "romaji": "kuroi",
+    "m": "black",
+    "id": "builtin-043",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "丸い",
+    "r": "まるい",
+    "romaji": "marui",
+    "m": "round, circular",
+    "id": "builtin-044",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "真っ直ぐ",
+    "r": "まっすぐ",
+    "romaji": "massugu",
+    "m": "straight ahead, direct",
+    "id": "builtin-045",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "不味い",
+    "r": "まずい",
+    "romaji": "mazui",
+    "m": "unpleasant",
+    "id": "builtin-046",
+    "type": "い-adj",
+    "tags": [
+      "adjective",
+      "อาหาร"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "短い",
+    "r": "みじかい",
+    "romaji": "mijikai",
+    "m": "short",
+    "id": "builtin-047",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "難しい",
+    "r": "むずかしい",
+    "romaji": "muzukashii",
+    "m": "difficult",
+    "id": "builtin-048",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "長い",
+    "r": "ながい",
+    "romaji": "nagai",
+    "m": "long (distance); long (time); lengthy.",
+    "id": "builtin-049",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "賑やか",
+    "r": "にぎやか",
+    "romaji": "nigiyaka",
+    "m": "bustling, busy",
+    "id": "builtin-050",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "温い",
+    "r": "ぬるい",
+    "romaji": "nurui",
+    "m": "luke warm",
+    "id": "builtin-051",
+    "type": "い-adj",
+    "tags": [
+      "adjective",
+      "อาหาร"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "美味しい",
+    "r": "おいしい",
+    "romaji": "oishii",
+    "m": "delicious",
+    "id": "builtin-052",
+    "type": "い-adj",
+    "tags": [
+      "adjective",
+      "อาหาร"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "重い",
+    "r": "おもい",
+    "romaji": "omoi",
+    "m": "heavy",
+    "id": "builtin-053",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "面白い",
+    "r": "おもしろい",
+    "romaji": "omoshiroi",
+    "m": "interesting",
+    "id": "builtin-054",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "多い",
+    "r": "おおい",
+    "romaji": "ooi",
+    "m": "many; numerous; a lot; large quantity; frequent",
+    "id": "builtin-055",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "大きい",
+    "r": "おおきい",
+    "romaji": "ookii",
+    "m": "big; large; great; important",
+    "id": "builtin-056",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "遅い",
+    "r": "おそい",
+    "romaji": "osoi",
+    "m": "slow; time-consuming; late",
+    "id": "builtin-057",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "立派",
+    "r": "りっぱ",
+    "romaji": "rippa",
+    "m": "splendid",
+    "id": "builtin-058",
+    "type": "な-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "寒い",
+    "r": "さむい",
+    "romaji": "samui",
+    "m": "cold",
+    "id": "builtin-059",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "k": "狭い",
+    "r": "せまい",
+    "romaji": "semai",
+    "m": "narrow",
+    "id": "builtin-060",
+    "type": "い-adj",
+    "tags": [
+      "adjective"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "extra-1",
+    "k": "父",
+    "r": "ちち",
+    "romaji": "chichi",
+    "m": "พ่อ (ของตนเอง)",
+    "type": "noun",
+    "tags": [
+      "ครอบครัว"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "extra-2",
+    "k": "母",
+    "r": "はは",
+    "romaji": "haha",
+    "m": "แม่ (ของตนเอง)",
+    "type": "noun",
+    "tags": [
+      "ครอบครัว"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "extra-3",
+    "k": "兄",
+    "r": "あに",
+    "romaji": "ani",
+    "m": "พี่ชาย (ของตนเอง)",
+    "type": "noun",
+    "tags": [
+      "ครอบครัว"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "extra-4",
+    "k": "姉",
+    "r": "あね",
+    "romaji": "ane",
+    "m": "พี่สาว (ของตนเอง)",
+    "type": "noun",
+    "tags": [
+      "ครอบครัว"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "extra-5",
+    "k": "弟",
+    "r": "おとうと",
+    "romaji": "otouto",
+    "m": "น้องชาย (ของตนเอง)",
+    "type": "noun",
+    "tags": [
+      "ครอบครัว"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "extra-6",
+    "k": "妹",
+    "r": "いもうと",
+    "romaji": "imouto",
+    "m": "น้องสาว (ของตนเอง)",
+    "type": "noun",
+    "tags": [
+      "ครอบครัว"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "extra-7",
+    "k": "家族",
+    "r": "かぞく",
+    "romaji": "kazoku",
+    "m": "ครอบครัว",
+    "type": "noun",
+    "tags": [
+      "ครอบครัว"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "extra-8",
+    "k": "ご飯",
+    "r": "ごはん",
+    "romaji": "gohan",
+    "m": "ข้าว / มื้ออาหาร",
+    "type": "noun",
+    "tags": [
+      "อาหาร"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "extra-9",
+    "k": "水",
+    "r": "みず",
+    "romaji": "mizu",
+    "m": "น้ำ",
+    "type": "noun",
+    "tags": [
+      "อาหาร"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "extra-10",
+    "k": "魚",
+    "r": "さかな",
+    "romaji": "sakana",
+    "m": "ปลา",
+    "type": "noun",
+    "tags": [
+      "อาหาร"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "extra-11",
+    "k": "肉",
+    "r": "にく",
+    "romaji": "niku",
+    "m": "เนื้อสัตว์",
+    "type": "noun",
+    "tags": [
+      "อาหาร"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "extra-12",
+    "k": "野菜",
+    "r": "やさい",
+    "romaji": "yasai",
+    "m": "ผัก",
+    "type": "noun",
+    "tags": [
+      "อาหาร"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "extra-13",
+    "k": "卵",
+    "r": "たまご",
+    "romaji": "tamago",
+    "m": "ไข่",
+    "type": "noun",
+    "tags": [
+      "อาหาร"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "extra-14",
+    "k": "果物",
+    "r": "くだもの",
+    "romaji": "kudamono",
+    "m": "ผลไม้",
+    "type": "noun",
+    "tags": [
+      "อาหาร"
+    ],
+    "source": "builtin"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "name": "kotoba-flashcards",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test tests/*.test.mjs && node --import tsx --test tests/ui/*.test.mjs",
+    "test:ui": "node --import tsx --test tests/ui/*.test.mjs",
+    "convert:jmdict": "node scripts/convert-jmdict.mjs"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "fake-indexeddb": "^6.2.8",
+    "jsdom": "^29.1.1",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "latest"
+  }
+}

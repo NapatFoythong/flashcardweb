@@ -1,0 +1,10 @@
+export type WordType = 'い-adj' | 'な-adj' | 'noun' | 'verb' | 'other';
+export type Sense = { lang: string; glosses: string[]; types: WordType[] };
+export type Word = { id: string; k: string; r: string; romaji: string; m: string; type: WordType; tags: string[]; source: 'builtin' | 'user'; types?: WordType[]; senses?: Sense[]; kanjiReadings?: { on: string[]; kun: string[] }; verbGroup?: 'ichidan' | 'godan' | 'irregular'; example?: { ja: string; reading?: string; translation: string }; note?: string; attribution?: { name: string; url: string; license: string; entryId?: string } };
+export type Deck = { id: string; name: string; wordIds: string[] };
+export type Progress = { box: number; due: number; reviews: number; firstSeenAt?: number };
+export type ReviewEvent = { id: string; wordId: string; at: number; day: string; correct: boolean; mode: 'study' | 'quiz'; fresh: boolean };
+export type Settings = { dailyGoal: number; newLimit: number; sessionSize: number | 'all'; showRomaji: boolean; showReading: boolean };
+export type Saved = { version: 1; words: Word[]; decks: Deck[]; progress: Record<string, Progress>; activity: Record<string, number>; events: ReviewEvent[]; bookmarks: string[]; suspended: string[]; settings: Settings };
+export const defaultSettings: Settings = { dailyGoal: 20, newLimit: 10, sessionSize: 20, showRomaji: true, showReading: true };
+export const emptyState: Saved = { version: 1, words: [], decks: [], progress: {}, activity: {}, events: [], bookmarks: [], suspended: [], settings: defaultSettings };
